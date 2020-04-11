@@ -5,3 +5,4 @@ https://s3-ap-northeast-1.amazonaws.com/switch-science.public/schematic/ESPr_Dev
   
 * マルチタスク  
 https://qiita.com/makotaka/items/dd035f4b2db94f87b63c  
+https://lang-ship.com/blog/work/esp32-freertos-l02-taskcreate/　　
